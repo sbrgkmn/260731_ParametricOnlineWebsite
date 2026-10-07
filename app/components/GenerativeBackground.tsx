@@ -1670,6 +1670,9 @@ export function GenerativeBackground() {
     };
 
     resize();
+    const resizeTarget = canvas.parentElement;
+    const resizeObserver = new ResizeObserver(resize);
+    if (resizeTarget) resizeObserver.observe(resizeTarget);
     window.addEventListener("resize", resize, { passive: true });
     window.addEventListener("pointermove", updatePointer, { passive: true });
     window.addEventListener("pointerdown", injectPointer, { passive: true });
@@ -1678,6 +1681,7 @@ export function GenerativeBackground() {
     render(performance.now());
 
     return () => {
+      resizeObserver.disconnect();
       window.removeEventListener("resize", resize);
       window.removeEventListener("pointermove", updatePointer);
       window.removeEventListener("pointerdown", injectPointer);

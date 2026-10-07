@@ -1,9 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { headers } from "next/headers";
-import { SiteFooter } from "./components/SiteFooter";
-import { SiteHeader } from "./components/SiteHeader";
-import { MotionController } from "./components/MotionController";
+import { UnderConstruction } from "./components/UnderConstruction";
 import { siteConfig } from "./lib/site";
 import "./globals.css";
 import "./friendly.css";
@@ -27,14 +25,14 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(requestOrigin),
     title: {
-      default: "Parametric Online — Learn computational design by building",
+      default: "Parametric Online — Under construction",
       template: "%s — Parametric Online",
     },
-    description:
-      "Free tutorials, downloadable scripts, community, and expert support for architects and designers working with computational design.",
+    description: "Parametric Online is being rebuilt. Follow the next release on YouTube, Discord, and Instagram.",
+    robots: { index: false, follow: false },
     openGraph: {
       title: "Parametric Online",
-      description: "Learn computational design by building.",
+      description: "A new Parametric Online is taking shape.",
       type: "website",
       url: requestOrigin,
       siteName: "Parametric Online",
@@ -50,7 +48,7 @@ export async function generateMetadata(): Promise<Metadata> {
     twitter: {
       card: "summary_large_image",
       title: "Parametric Online",
-      description: "Learn computational design by building.",
+      description: "A new Parametric Online is taking shape.",
       images: [socialImage],
     },
   };
@@ -64,9 +62,7 @@ export const viewport: Viewport = {
   colorScheme: "light dark",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout() {
   return (
     <html lang="en" data-theme="dark" suppressHydrationWarning>
       <head>
@@ -78,13 +74,10 @@ export default function RootLayout({
         />
       </head>
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        <MotionController />
         <a className="skip-link" href="#main-content">
           Skip to content
         </a>
-        <SiteHeader />
-        <div id="main-content">{children}</div>
-        <SiteFooter />
+        <UnderConstruction />
       </body>
     </html>
   );
