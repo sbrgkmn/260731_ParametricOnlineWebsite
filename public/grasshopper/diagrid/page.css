@@ -11,6 +11,9 @@ header a{text-decoration:none;gap:.7rem;font-weight:600}
 .brand{font-size:1rem;line-height:.95;text-transform:uppercase;font-weight:800;letter-spacing:-.04em}
 .brand img{border-radius:50%}
 .channel{font-size:.9375rem}
+.library{margin-left:auto;margin-right:1.8rem;font-size:.9375rem}
+@media(max-width:570px){.channel{display:none}.library{margin-right:0;font-size:.875rem}}
+@media(max-width:350px){header{flex-wrap:wrap;gap:.75rem}.library{margin-left:0}}
 main{display:grid;grid-template-columns:1.17fr 1fr;grid-template-rows:1fr auto auto 1fr;column-gap:min(6vw,6.5rem);padding:clamp(2rem,6vh,6rem) 0}
 .intro{grid-area:2/2}
 .label{font:600 .875rem/1.5 "Courier New",monospace;letter-spacing:.06em;color:#ff7844;text-transform:uppercase}
