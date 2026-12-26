@@ -41,7 +41,8 @@ if (window.fetch && window.URLSearchParams && URL.createObjectURL) {
       }
       if (!response.ok || !response.headers.get('Content-Type')?.startsWith('application/octet-stream')) throw Error();
       const file = await response.blob();
-      if (file.size !== 16236) throw Error();
+      const size = Number(response.headers.get('X-Definition-Bytes'));
+      if (!file.size || (size && file.size !== size)) throw Error();
       again.href = URL.createObjectURL(file);
       again.hidden = false;
       form.reset();
