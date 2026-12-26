@@ -2,9 +2,9 @@ const choices = document.querySelector('.choices');
 const hero = document.querySelector('.hero');
 const caption = document.querySelector('#caption');
 const variations = {
-  timber: hero.alt,
+  timber: 'A curved timber diagrid pavilion in a sunlit woodland clearing',
   concrete: 'A concrete diamond lattice beside the water in daylight',
-  bronze: 'A bronze diagrid tower lit from within at dusk'
+  bronze: hero.alt
 };
 choices.hidden = false;
 for (const button of choices.children) {
