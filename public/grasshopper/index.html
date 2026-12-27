@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#090909">
-  <title>Blender scenes, Rhino tools and Grasshopper definitions | Parametric Online</title>
-  <meta name="description" content="Browse editable Blender scenes, Rhino tools and Grasshopper definitions. Watch each model change as you adjust its parameters, then download the working file.">
+  <title>ComfyUI workflows, Blender scenes, Rhino tools and Grasshopper definitions | Parametric Online</title>
+  <meta name="description" content="Browse editable ComfyUI workflows, Blender scenes, Rhino tools and Grasshopper definitions. Preview each example and download the working files.">
   <link rel="canonical" href="https://parametric.online/grasshopper/">
-  <meta property="og:title" content="Blender, Rhino and Grasshopper tools | Parametric Online">
+  <meta property="og:title" content="ComfyUI, Blender, Rhino and Grasshopper tools | Parametric Online">
   <meta property="og:image" content="https://parametric.online/grasshopper/diagrid/curve-to-tower.jpg">
   <meta property="og:image:width" content="3840">
   <meta property="og:image:height" content="2160">
@@ -28,6 +28,84 @@
 </header>
 <main>
   <h1>Design tools<span>.</span></h1>
+  <article class="blender" id="comfyui-sketch-to-architecture" aria-labelledby="comfyui-sketch-to-architecture-title">
+    <div class="media">
+      <div class="stage">
+        <img class="render" src="./comfyui-sketch-to-architecture/render.webp" width="1600" height="900" fetchpriority="high" alt="Glass pavilion with illuminated steps">
+        <a class="play" href="./comfyui-sketch-to-architecture/preview.mp4" aria-label="Play Sketch to render preview, 8 seconds">
+          <svg aria-hidden="true" height="16" width="16" viewBox="0 0 16 16"><path fill="currentColor" d="M3 1l12 7-12 7Z"/></svg>
+          Play preview <span>0:08</span>
+        </a>
+        <video hidden preload="none" controls playsinline muted poster="./comfyui-sketch-to-architecture/before.webp" aria-label="Sketch to render comparison" aria-describedby="comfyui-sketch-to-architecture-demo" src="./comfyui-sketch-to-architecture/preview.mp4"></video>
+        <button hidden class="close" type="button" aria-label="Close preview and show rendering">Close</button>
+      </div>
+      <p class="caption" aria-live="polite">AI conceptual visualization · Original drawing by Parametric Online</p>
+      <p id="comfyui-sketch-to-architecture-demo" class="visually-hidden">Glass pavilion with illuminated steps. Compare the source and the conceptual result.</p>
+    </div>
+    <div class="details">
+      <p class="category">ComfyUI &nbsp; / &nbsp; Canny ControlNet</p>
+      <h2 id="comfyui-sketch-to-architecture-title"><a href="./comfyui-sketch-to-architecture/">Sketch to render</a></h2>
+      <p class="description">Trace a glass pavilion, switch a courtyard from earth to stone and test the shadow under a cantilever.</p>
+
+      <a class="download" href="./comfyui-sketch-to-architecture/">
+        <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>
+        Get free workflow
+      </a>
+      <p class="note">JSON + drawings &nbsp;·&nbsp; Email signup</p>
+    </div>
+  </article>
+  <article class="blender" id="comfyui-interior-relight" aria-labelledby="comfyui-interior-relight-title">
+    <div class="media">
+      <div class="stage">
+        <img class="render" src="./comfyui-interior-relight/render.webp" width="1600" height="900" loading="lazy" alt="Warm evening light in the music room">
+        <a class="play" href="./comfyui-interior-relight/preview.mp4" aria-label="Play Interior depth preview, 8 seconds">
+          <svg aria-hidden="true" height="16" width="16" viewBox="0 0 16 16"><path fill="currentColor" d="M3 1l12 7-12 7Z"/></svg>
+          Play preview <span>0:08</span>
+        </a>
+        <video hidden preload="none" controls playsinline muted poster="./comfyui-interior-relight/before.webp" aria-label="Interior depth comparison" aria-describedby="comfyui-interior-relight-demo" src="./comfyui-interior-relight/preview.mp4"></video>
+        <button hidden class="close" type="button" aria-label="Close preview and show rendering">Close</button>
+      </div>
+      <p class="caption" aria-live="polite">AI conceptual visualization · Dreamyshade · CC BY-SA 4.0</p>
+      <p id="comfyui-interior-relight-demo" class="visually-hidden">Warm evening light in the music room. Compare the source and the conceptual result.</p>
+    </div>
+    <div class="details">
+      <p class="category">ComfyUI &nbsp; / &nbsp; Depth Anything + ControlNet</p>
+      <h2 id="comfyui-interior-relight-title"><a href="./comfyui-interior-relight/">Interior depth</a></h2>
+      <p class="description">Turn daylight into evening light while keeping the piano and sofa in place. Try the same depth graph on three other interiors.</p>
+
+      <a class="download" href="./comfyui-interior-relight/">
+        <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>
+        Get free workflow
+      </a>
+      <p class="note">JSON + Python &nbsp;·&nbsp; Email signup</p>
+    </div>
+  </article>
+  <article class="blender" id="comfyui-facade-retrofit" aria-labelledby="comfyui-facade-retrofit-title">
+    <div class="media">
+      <div class="stage">
+        <img class="render" src="./comfyui-facade-retrofit/render.webp" width="1600" height="900" loading="lazy" alt="Turquoise Art Nouveau surrounds on the Berlin facade">
+        <a class="play" href="./comfyui-facade-retrofit/preview.mp4" aria-label="Play Three façades preview, 8 seconds">
+          <svg aria-hidden="true" height="16" width="16" viewBox="0 0 16 16"><path fill="currentColor" d="M3 1l12 7-12 7Z"/></svg>
+          Play preview <span>0:08</span>
+        </a>
+        <video hidden preload="none" controls playsinline muted poster="./comfyui-facade-retrofit/before.webp" aria-label="Three façades comparison" aria-describedby="comfyui-facade-retrofit-demo" src="./comfyui-facade-retrofit/preview.mp4"></video>
+        <button hidden class="close" type="button" aria-label="Close preview and show rendering">Close</button>
+      </div>
+      <p class="caption" aria-live="polite">AI conceptual visualization · Tuxyso · CC BY-SA 4.0</p>
+      <p id="comfyui-facade-retrofit-demo" class="visually-hidden">Turquoise Art Nouveau surrounds on the Berlin facade. Compare the source and the conceptual result.</p>
+    </div>
+    <div class="details">
+      <p class="category">ComfyUI &nbsp; / &nbsp; Segmentation + ControlNet</p>
+      <h2 id="comfyui-facade-retrofit-title"><a href="./comfyui-facade-retrofit/">Three façades</a></h2>
+      <p class="description">Rework one Berlin elevation in Gothic, Baroque and Art Nouveau styles while protecting the glass in twelve windows.</p>
+
+      <a class="download" href="./comfyui-facade-retrofit/">
+        <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>
+        Get free workflow
+      </a>
+      <p class="note">JSON + Python &nbsp;·&nbsp; Email signup</p>
+    </div>
+  </article>
   <article class="blender" id="blender-ribbed-desk" aria-labelledby="blender-ribbed-desk-title">
     <div class="media">
       <div class="stage">
