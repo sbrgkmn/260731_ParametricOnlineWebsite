@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#090909">
-  <title>Rhino tools and Grasshopper definitions | Parametric Online</title>
-  <meta name="description" content="Browse editable Rhino tools and Grasshopper definitions. Watch each model change as you adjust its parameters, then download the working file.">
+  <title>Blender scenes, Rhino tools and Grasshopper definitions | Parametric Online</title>
+  <meta name="description" content="Browse editable Blender scenes, Rhino tools and Grasshopper definitions. Watch each model change as you adjust its parameters, then download the working file.">
   <link rel="canonical" href="https://parametric.online/grasshopper/">
-  <meta property="og:title" content="Grasshopper definitions | Parametric Online">
+  <meta property="og:title" content="Blender, Rhino and Grasshopper tools | Parametric Online">
   <meta property="og:image" content="https://parametric.online/grasshopper/diagrid/curve-to-tower.jpg">
   <meta property="og:image:width" content="3840">
   <meta property="og:image:height" content="2160">
@@ -16,6 +16,7 @@
   <meta name="twitter:image" content="https://parametric.online/grasshopper/diagrid/curve-to-tower.jpg">
   <link rel="icon" href="/favicon.svg">
   <link rel="stylesheet" href="./library.css">
+  <style>article.blender .stage{aspect-ratio:16/9}article.blender .render{object-fit:contain}.brand img{clip-path:circle(47.7%)}</style>
   <script defer src="./library.js"></script>
 </head>
 <body>
@@ -26,7 +27,59 @@
   </a>
 </header>
 <main>
-  <h1>Rhino &amp; Grasshopper<span>.</span></h1>
+  <h1>Design tools<span>.</span></h1>
+  <article class="blender" id="blender-ribbed-desk" aria-labelledby="blender-ribbed-desk-title">
+    <div class="media">
+      <div class="stage">
+        <img class="render" src="./blender-ribbed-desk/render.webp" width="1600" height="900" fetchpriority="high" alt="A wave of oak ribs across a reception desk">
+        <a class="play" href="./blender-ribbed-desk/preview.mp4" aria-label="Play Fold desk preview, 8 seconds">
+          <svg aria-hidden="true" height="16" width="16" viewBox="0 0 16 16"><path fill="currentColor" d="M3 1l12 7-12 7Z"/></svg>
+          Play preview <span>0:08</span>
+        </a>
+        <video hidden preload="none" controls playsinline muted poster="./blender-ribbed-desk/before.webp" aria-label="Fold desk orbit" aria-describedby="blender-ribbed-desk-demo" src="./blender-ribbed-desk/preview.mp4"></video>
+        <button hidden class="close" type="button" aria-label="Close preview and show rendering">Close</button>
+      </div>
+      <p class="caption" aria-live="polite">Blender · Cycles</p>
+      <p id="blender-ribbed-desk-demo" class="visually-hidden">A wave of oak ribs across a reception desk seen from several angles.</p>
+    </div>
+    <div class="details">
+      <p class="category">Blender 4.5 &nbsp; / &nbsp; Codex + MCP</p>
+      <h2 id="blender-ribbed-desk-title"><a href="./blender-ribbed-desk/">Fold desk</a></h2>
+      <p class="description">Make a wave from 81 oak ribs. Move the crest, narrow the waist and tilt the ribs while keeping the worktop level.</p>
+
+      <a class="download" href="./blender-ribbed-desk/">
+        <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>
+        Get free scene
+      </a>
+      <p class="note">Scene + Python &nbsp;·&nbsp; Email signup</p>
+    </div>
+  </article>
+  <article class="blender" id="blender-lattice-shoe" aria-labelledby="blender-lattice-shoe-title">
+    <div class="media">
+      <div class="stage">
+        <img class="render" src="./blender-lattice-shoe/render.webp" width="1600" height="900" fetchpriority="high" alt="A white slip-on with a continuous triangular lattice">
+        <a class="play" href="./blender-lattice-shoe/preview.mp4" aria-label="Play Strata shoe preview, 8 seconds">
+          <svg aria-hidden="true" height="16" width="16" viewBox="0 0 16 16"><path fill="currentColor" d="M3 1l12 7-12 7Z"/></svg>
+          Play preview <span>0:08</span>
+        </a>
+        <video hidden preload="none" controls playsinline muted poster="./blender-lattice-shoe/before.webp" aria-label="Strata shoe orbit" aria-describedby="blender-lattice-shoe-demo" src="./blender-lattice-shoe/preview.mp4"></video>
+        <button hidden class="close" type="button" aria-label="Close preview and show rendering">Close</button>
+      </div>
+      <p class="caption" aria-live="polite">Blender · Cycles</p>
+      <p id="blender-lattice-shoe-demo" class="visually-hidden">A white slip-on with a continuous triangular lattice seen from several angles.</p>
+    </div>
+    <div class="details">
+      <p class="category">Blender 4.5 &nbsp; / &nbsp; Codex + MCP</p>
+      <h2 id="blender-lattice-shoe-title"><a href="./blender-lattice-shoe/">Strata shoe</a></h2>
+      <p class="description">Turn a solid slip-on into a continuous mesh. Stagger each section, open the triangles and round their edges, even under the sole.</p>
+
+      <a class="download" href="./blender-lattice-shoe/">
+        <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>
+        Get free scene
+      </a>
+      <p class="note">Scene + Python &nbsp;·&nbsp; Email signup</p>
+    </div>
+  </article>
   <article id="rhino-mcp" aria-labelledby="rhino-mcp-title">
     <div class="media">
       <div class="stage">
@@ -45,7 +98,7 @@
       <p class="category">Rhino 8 &nbsp; / &nbsp; Codex + RhinoMCP</p>
       <h2 id="rhino-mcp-title"><a href="./rhino-mcp/">Barcelona Pavilion</a></h2>
       <p class="description">Build a pavilion study from a prompt, then extend the roof over the pool. Get both Rhino models, the prompts and the Pavilion Studio tools.</p>
-      
+
       <a class="download" href="./rhino-mcp/">
         <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>
         Get free exercise
