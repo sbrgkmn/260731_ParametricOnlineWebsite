@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>Barcelona Pavilion — Free Rhino 8 exercise | Parametric Online</title>
+  <meta name="description" content="Download both Barcelona Pavilion models, the two design prompts, and the Pavilion Studio tools for Rhino 8 and Codex.">
+  <link rel="canonical" href="https://parametric.online/grasshopper/rhino-mcp/">
+  <meta property="og:image" content="https://parametric.online/grasshopper/rhino-mcp/two-prompts.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Two prompts. Barcelona Pavilion model under a blue evening sky.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://parametric.online/grasshopper/rhino-mcp/two-prompts.jpg">
+  <meta property="og:title" content="Barcelona Pavilion — Free Rhino 8 exercise">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="./page.css">
+  <script src="./page.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="/"><img width="46" height="46" src="/parametric-youtube-logo.jpg" alt="">Parametric<br>Online</a>
+  <a class="library" href="../">Grasshopper library</a>
+  <a class="channel" href="https://www.youtube.com/channel/UCHGjWx-r-g_scgX-kIQc5sw">
+    <svg aria-hidden="true" width="24" height="18" viewBox="0 0 24 18"><rect y="1" width="24" height="16" fill="currentColor" rx="5"/><path d="M10 5.5v7L16 9Z" fill="#090909"/></svg> YouTube
+  </a>
+</header>
+<main>
+  <div class="intro">
+    <p class="label">Free Rhino 8 exercise</p>
+    <h1>Barcelona Pavilion<span>.</span></h1>
+    <p class="summary">Extend the roof four meters over the reflecting pool while keeping all eight columns in place. Compare both Rhino models or recreate the edit with two prompts.</p>
+    <p class="guide">Open the .3dm files directly in Rhino 8. To run Pavilion Studio, use Windows, Python and RhinoMCP. New prompts also require Codex. Setup guide included.</p>
+  </div>
+  <figure>
+    <img class="hero" width="1600" height="900" src="./render.webp" alt="Conceptual visualization of the Barcelona Pavilion study beside a reflecting pool">
+    <figcaption>
+      <div class="choices" role="group" aria-label="Preview a roof study" hidden>
+        <button type="button" aria-pressed="true" data-image="render">Blue hour</button>
+        <button type="button" aria-pressed="false" data-image="before">20 m roof</button>
+        <button type="button" aria-pressed="false" data-image="after">24 m roof</button>
+      </div>
+      <p id="caption" aria-live="polite">AI-generated concept</p>
+    </figcaption>
+  </figure>
+  <section aria-label="Get the file">
+    <ul><li>Rhino 8</li><li>2 editable models</li><li>Free ZIP</li></ul>
+    <form method="post" action="https://parametric-downloads.sgokmen.chatgpt.site/rhino-mcp">
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" maxlength="254" placeholder="you@example.com" autocomplete="email" required aria-describedby="privacy">
+      <div hidden><label>Company<input type="text" name="company" autocomplete="off" tabindex="-1"></label></div>
+      <button type="submit">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>
+        <span>Download free exercise</span>
+      </button>
+    </form>
+    <p role="status"></p>
+    <button type="button" id="again" hidden>Download Pavilion-Studio.zip again</button>
+    <p id="privacy">We privately record your email, the requested file, signup date, download count and latest download time. No mailing list. <a href="mailto:contact@sabrigokmen.com?subject=Remove%20my%20Pavilion%20signup">Request deletion</a></p>
+  </section>
+</main>
+</body>
+</html>
