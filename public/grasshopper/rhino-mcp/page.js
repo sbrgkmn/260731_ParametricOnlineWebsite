@@ -71,3 +71,30 @@ if (window.fetch && window.URLSearchParams && URL.createObjectURL) {
     }
   }
 }
+
+async function showFilms(){
+  const endpoint = new URL(form.action);
+  const response = await fetch(endpoint.origin + '/watch' + endpoint.pathname, {credentials:'omit'});
+  if(!response.ok) return;
+  const films=await response.json();
+  const boxes=document.querySelectorAll('.films > div');
+  let pending=Infinity;
+  films.forEach(({at,id},i)=>{
+    if(!id){
+      pending=Math.min(pending,Date.parse(at)-Date.now());
+      return;
+    }
+    if(!/^[A-Za-z0-9_-]{11}$/.test(id) || boxes[i].querySelector('iframe')) return;
+    const player=document.createElement('iframe');
+    player.title=boxes[i].querySelector('h2').textContent;
+    player.loading='lazy';
+    player.src='https://www.youtube-nocookie.com/embed/'+id;
+    player.allowFullscreen=true;
+    const link=document.createElement('a');
+    link.textContent='Watch on YouTube ↗';
+    link.href='https://youtu.be/'+id;
+    boxes[i].querySelector('p').replaceChildren(player,link);
+  });
+  if(Number.isFinite(pending)) setTimeout(()=>showFilms().catch(()=>{}),Math.min(86400000,Math.max(60000,pending+2000)));
+}
+showFilms().catch(()=>{});

@@ -63,3 +63,10 @@ h1{font-size:clamp(3rem,5.35vw,5.25rem);max-width:none}
 .hero{flex:none;height:auto;min-height:0;aspect-ratio:16/9;object-fit:contain}
 figure{align-self:center;width:100%}
 @media(max-width:760px){h1{font-size:clamp(2.15rem,10vw,3.95rem)}}
+
+.films{border-top:1px solid var(--line);display:grid;grid-template-columns:2fr 1fr;gap:2rem;padding:2rem 0 4rem}
+.films h2{margin:0 0 .7rem;letter-spacing:-.04em}
+.films p{color:#ccc}
+.films iframe{width:100%;aspect-ratio:16/9;border:0;background:#111}
+.films div+div iframe{aspect-ratio:9/16;max-width:240px}
+@media(max-width:700px){.films{grid-template-columns:1fr}ul{flex-wrap:wrap;row-gap:.4rem}}

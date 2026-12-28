@@ -76,4 +76,4 @@ figure{align-self:center;min-width:0}
 .films div+div iframe{aspect-ratio:9/16;max-width:240px}
 @media(max-width:700px){.films{grid-template-columns:1fr}ul{flex-wrap:wrap;row-gap:.4rem}}
 
-.films{grid-template-columns:1fr;max-width:920px;margin:auto}.credits{padding-bottom:4rem;color:#ccc;overflow-wrap:anywhere}.credits summary{cursor:pointer}.credits a{color:#ff895c}#caption{font-size:.9rem}.choices button{min-height:38px}.summary,.guide{font-size:1rem}.hero{aspect-ratio:auto;max-height:60vh}.brand img{clip-path:circle(47.7%)}
+.films{max-width:1180px;margin:auto}.credits{padding-bottom:4rem;color:#ccc;overflow-wrap:anywhere}.credits summary{cursor:pointer}.credits a{color:#ff895c}#caption{font-size:.9rem}.choices button{min-height:38px}.summary,.guide{font-size:1rem}.hero{aspect-ratio:auto;max-height:60vh}.brand img{clip-path:circle(47.7%)}
